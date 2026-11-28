@@ -3,7 +3,7 @@ import 'dart:typed_data';
 
 import 'package:cross_file/cross_file.dart';
 import 'package:file_picker/file_picker.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:share_plus/share_plus.dart';
 
 import 'cadangan.dart';
@@ -28,7 +28,7 @@ class _HalamanCadanganState extends State<HalamanCadangan> {
   Future<(Uint8List, String)> _siapkan() async {
     final tabel = await DatabaseHelper.instance.ambilSemuaTabel();
     final teks = susunCadangan(tabel);
-    final nama = 'kas-kontrakan-${tanggalIso(DateTime.now())}.json';
+    final nama = 'ourbalance-${tanggalIso(DateTime.now())}.json';
     return (Uint8List.fromList(utf8.encode(teks)), nama);
   }
 
@@ -42,7 +42,7 @@ class _HalamanCadanganState extends State<HalamanCadangan> {
         ShareParams(
           files: [XFile.fromData(bytes, mimeType: 'application/json')],
           fileNameOverrides: [nama],
-          title: 'Cadangan Kas Kontrakan',
+          title: 'Cadangan OurBalance',
         ),
       );
     } catch (e) {

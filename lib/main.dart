@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'database_helper.dart';
 import 'format.dart';
@@ -23,7 +23,7 @@ class KasKontrakanApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Kas Kontrakan',
+      title: 'OurBalance',
       theme: buatTema(),
       themeMode: ThemeMode.light,
       home: const HalamanBeranda(),
@@ -232,7 +232,7 @@ class _HalamanBerandaState extends State<HalamanBeranda> {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Kas Kontrakan'),
+        title: const Text('OurBalance'),
         actions: [
           PopupMenuButton<String>(
             tooltip: 'Menu',

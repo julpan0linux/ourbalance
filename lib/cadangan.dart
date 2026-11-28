@@ -72,7 +72,7 @@ Cadangan bacaCadangan(String teks) {
     throw const FormatException('Isi berkas tidak dikenali sebagai cadangan.');
   }
   if (mentah['aplikasi'] != namaAplikasi) {
-    throw const FormatException('Berkas ini bukan cadangan Kas Kontrakan.');
+    throw const FormatException('Berkas ini bukan cadangan OurBalance.');
   }
   final versi = mentah['versi_skema'];
   if (versi is! int || versi < 1) {
